@@ -1,8 +1,8 @@
-<h2 data-importer="text" align="left">Hi 👋! My name is ... and I'm a ..., from ....</h2>
+<h2 data-importer="text" align="left">Hi 👋! My name is Andrew<br>From - 🇮🇹</h2>
 
 ###
 
-<h3 data-importer="text" align="left">SKILL:</h3>
+<h2 data-importer="text" align="left">SKILL:</h2>
 
 ###
 
@@ -105,19 +105,19 @@
 
 ###
 
-<img data-importer="image" align="right" height="222" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExYnczMmdzNHY5cmNpd3N4cGh6M3RpNGtrZ2lnYWdwZjdxempiNnQwOCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/3Fn9qx4vrs2pNbUnL9/giphy.gif"  />
+<div data-importer="stats" align="center">
+  <img src="https://raw.githubusercontent.com/maurodesouza/maurodesouza/stats-output/stats.svg?hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph"  />
+  <img src="https://streak-stats.demolab.com?user=maurodesouza&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5" height="150" alt="streak graph"  />
+</div>
 
 ###
 
-<div data-importer="stats" align="center">
-  <img src="https://raw.githubusercontent.com/FinnMoran/FinnMoran/stats-output/stats.svg?hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph"  />
-  <img src="https://streak-stats.demolab.com?user=FinnMoran&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5" height="150" alt="streak graph"  />
-</div>
+<img data-importer="image" align="right" height="222" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExYnczMmdzNHY5cmNpd3N4cGh6M3RpNGtrZ2lnYWdwZjdxempiNnQwOCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/3Fn9qx4vrs2pNbUnL9/giphy.gif"  />
 
 ###
 
 <br clear="both">
 
-<img data-importer="snake" src="https://raw.githubusercontent.com/FinnMoran/FinnMoran/snake-output/snake.svg" alt="Snake animation" />
+<img data-importer="snake" src="https://raw.githubusercontent.com/maurodesouza/maurodesouza/snake-output/snake.svg" alt="Snake animation" />
 
 ###

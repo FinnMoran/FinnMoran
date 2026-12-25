@@ -105,7 +105,7 @@
 
 ###
 
-<img data-importer="image" align="right" height="260" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExYnczMmdzNHY5cmNpd3N4cGh6M3RpNGtrZ2lnYWdwZjdxempiNnQwOCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/3Fn9qx4vrs2pNbUnL9/giphy.gif"  />
+<img data-importer="image" align="right" height="222" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExYnczMmdzNHY5cmNpd3N4cGh6M3RpNGtrZ2lnYWdwZjdxempiNnQwOCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/3Fn9qx4vrs2pNbUnL9/giphy.gif"  />
 
 ###
 
